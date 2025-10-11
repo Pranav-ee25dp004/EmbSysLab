@@ -1,3 +1,10 @@
+/**
+ * ESL Lab, IIT Dharwad - Lab 9 Assignment
+ * Author(s): 1) Pranav Deshpande (EE25DP004), 2) Sujit Nayak (EE25MR009)
+ * Problem:
+ *   - Floating point addition without FPU.
+ */
+
 #include <stdint.h>
 
 #ifdef __GNUC__
